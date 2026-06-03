@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Anupama C M Profile</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f4;
+            margin: 0;
+            padding: 0;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 50px auto;
+            background: white;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+
+        h1 {
+            text-align: center;
+            color: #333;
+        }
+
+        ul {
+            line-height: 1.8;
+            font-size: 18px;
+        }
+
+        .contact {
+            margin-top: 20px;
+            padding-top: 15px;
+            border-top: 1px solid #ddd;
+        }
+
+        .contact h2 {
+            color: #444;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <h1>Anupama C M Profile</h1>
+
+        <ul>
+            <li>A BCA 3rd year student with skills in Python, Excel, and SQL.</li>
+            <li>Did online courses from IIT Bombay and currently an intern in IIT Palakkad.</li>
+            <li>Have a decent number of followers on LinkedIn.</li>
+            <li>Looking for Data Analyst and Programmer roles.</li>
+        </ul>
+
+        <div class="contact">
+            <h2>Contact Me</h2>
+            <p><strong>Phone:</strong> 123984</p>
+            <p><strong>LinkedIn Username:</strong> Anupama C M</p>
+        </div>
+    </div>
+
+</body>
+</html>
